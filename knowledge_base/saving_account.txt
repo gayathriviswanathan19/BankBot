@@ -1,0 +1,10 @@
+A savings account is a bank account used
+to save money securely.
+
+Customers can deposit and withdraw money.
+
+Interest is calculated based on the bank's
+applicable interest rate and account terms.
+
+Minimum balance requirements depend on
+the bank and account type.

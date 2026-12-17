@@ -1,0 +1,9 @@
+KYC means Know Your Customer.
+
+Banks use KYC to verify customer identity.
+
+Common KYC documents include PAN card
+and officially accepted identity documents.
+
+KYC requirements depend on applicable
+banking regulations.

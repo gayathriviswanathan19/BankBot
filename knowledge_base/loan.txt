@@ -1,0 +1,11 @@
+A bank loan is money borrowed from a bank.
+
+Customers must repay the loan with interest.
+
+EMI means Equated Monthly Instalment.
+
+EMI depends on loan amount, interest rate
+and loan repayment period.
+
+Personal loans and home loans have
+different eligibility requirements.
